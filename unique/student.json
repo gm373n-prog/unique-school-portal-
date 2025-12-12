@@ -1,0 +1,199 @@
+{
+  "students": [
+    {
+      "username": "hafiz",
+      "password": "hafiz123",
+      "name": "Hafiz",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"English","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":90,"percentage":90},
+        {"name":"Physics","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":89,"percentage":89},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":92,"percentage":92}
+      ]
+    },
+    {
+      "username": "ahmedibrahim",
+      "password": "ahmedibrahim123",
+      "name": "Ahmed Ibrahim",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"English","total_marks":100,"obtained_marks":89,"percentage":89},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":91,"percentage":91},
+        {"name":"Physics","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":90,"percentage":90},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":93,"percentage":93}
+      ]
+    },
+    {
+      "username": "azan",
+      "password": "azan123",
+      "name": "Azan",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"English","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Physics","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":90,"percentage":90}
+      ]
+    },
+    {
+      "username": "awais",
+      "password": "awais123",
+      "name": "Awais",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"English","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":90,"percentage":90},
+        {"name":"Physics","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":89,"percentage":89},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":91,"percentage":91}
+      ]
+    },
+    {
+      "username": "omer",
+      "password": "omer123",
+      "name": "Omer",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":83,"percentage":83},
+        {"name":"English","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Physics","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":89,"percentage":89}
+      ]
+    },
+    {
+      "username": "abdllahmalik",
+      "password": "abdllahmalik123",
+      "name": "Abdullah Malik",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"English","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":89,"percentage":89},
+        {"name":"Physics","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":90,"percentage":90}
+      ]
+    },
+    {
+      "username": "azanAhmed",
+      "password": "azanAhmed123",
+      "name": "Azan Ahmed",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"English","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":90,"percentage":90},
+        {"name":"Physics","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":89,"percentage":89},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":91,"percentage":91}
+      ]
+    },
+    {
+      "username": "musa",
+      "password": "musa123",
+      "name": "Musa",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"English","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Physics","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":90,"percentage":90}
+      ]
+    },
+    {
+      "username": "abdullahaliabid",
+      "password": "abdullahaliabid123",
+      "name": "Abdullah Ali Abid",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"English","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":89,"percentage":89},
+        {"name":"Physics","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":90,"percentage":90}
+      ]
+    },
+    {
+      "username": "daniyal",
+      "password": "daniyal123",
+      "name": "Daniyal",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"English","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Physics","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Computer Science","total_marks":100,"obtained_marks":89,"percentage":89}
+      ]
+    },
+    {
+      "username": "hamza",
+      "password": "hamza123",
+      "name": "Hamza",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"English","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":89,"percentage":89},
+        {"name":"Physics","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":88,"percentage":88},
+        {"name":"Biology","total_marks":100,"obtained_marks":90,"percentage":90}
+      ]
+    },
+    {
+      "username": "mohsin",
+      "password": "mohsin123",
+      "name": "Mohsin",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"English","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":85,"percentage":85},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":87,"percentage":87},
+        {"name":"Physics","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":86,"percentage":86},
+        {"name":"Biology","total_marks":100,"obtained_marks":89,"percentage":89}
+      ]
+    },
+    {
+      "username": "khizar",
+      "password": "khizar123",
+      "name": "Khizar",
+      "class": "10th",
+      "subjects": [
+        {"name":"Urdu","total_marks":100,"obtained_marks":82,"percentage":82},
+        {"name":"English","total_marks":100,"obtained_marks":84,"percentage":84},
+        {"name":"Pakistan Studies","total_marks":100,"obtained_marks":81,"percentage":81},
+        {"name":"Mathematics","total_marks":100,"obtained_marks":83,"percentage":83},
+        {"name":"Physics","total_marks":100,"obtained_marks":82,"percentage":82},
+        {"name":"Chemistry","total_marks":100,"obtained_marks":80,"percentage":80},
+        {"name":"Biology","total_marks":100,"obtained_marks":85,"percentage":85}
+      ]
+    }
+  ]
+}

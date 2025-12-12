@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Unique School Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <h1>Student Dashboard</h1>
+    <div id="studentInfo"></div>
+    <table id="marksTable">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Total Marks</th>
+          <th>Obtained Marks</th>
+          <th>Percentage</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+      <tfoot id="summary"></tfoot>
+    </table>
+
+    <div class="nav-buttons">
+      <a href="about.html"><button>About</button></a>
+      <a href="contact.html"><button>Contact</button></a>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <script>
+    const student = JSON.parse(localStorage.getItem("currentStudent"));
+    if(!student){
+      window.location.href = "login.html";
+    } else {
+      document.getElementById("studentInfo").innerHTML = `
+        <h2>${student.name}</h2>
+        <p>Class: ${student.class}</p>
+      `;
+
+      const tbody = document.querySelector("#marksTable tbody");
+      let totalMarks = 0;
+      let totalObtained = 0;
+
+      student.subjects.forEach(sub => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${sub.name}</td>
+          <td>${sub.total_marks}</td>
+          <td>${sub.obtained_marks}</td>
+          <td>${sub.percentage}%</td>
+        `;
+        tbody.appendChild(tr);
+        totalMarks += sub.total_marks;
+        totalObtained += sub.obtained_marks;
+      });
+
+      const overallPercentage = ((totalObtained / totalMarks) * 100).toFixed(2);
+      document.getElementById("summary").innerHTML = `
+        <tr>
+          <th>Total</th>
+          <th>${totalMarks}</th>
+          <th>${totalObtained}</th>
+          <th>${overallPercentage}%</th>
+        </tr>
+      `;
+    }
+
+    function logout(){
+      localStorage.removeItem("currentStudent");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>
